@@ -1,0 +1,19 @@
+$ mpiexec --oversubscribe -n 6 python3 lab08_custom_op.py
+=== Lab 3.1 custom reduction ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=6
+PIDs by rank: 0:15074, 1:15075, 2:15076, 3:15077, 4:15078, 5:15079
+Top-12 (descending):
+   1. 0.999999336999363
+   2. 0.999994284711385
+   3. 0.999992839139312
+   4. 0.999992439913382
+   5. 0.999992070528871
+   6. 0.999984344061663
+   7. 0.999984067253774
+   8. 0.999983695251714
+   9. 0.999981111345382
+  10. 0.999975208895720
+  11. 0.999974111980714
+  12. 0.999973260343377
+matches central sort of 300000 values: True; op and datatype freed
+(exit code 0)

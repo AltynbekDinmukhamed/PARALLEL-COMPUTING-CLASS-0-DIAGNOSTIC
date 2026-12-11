@@ -1,0 +1,15 @@
+$ python3 lab02_eager_probe.py
+=== Lab 1.2 eager probe ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303
+  k=12 N=    4096 bytes=    32768: DEADLOCK
+  k= 7 N=     128 bytes=     1024: completes
+  k= 9 N=     512 bytes=     4096: DEADLOCK
+  k= 8 N=     256 bytes=     2048: completes
+Largest payload that completes: 4016 bytes
+Smallest payload that deadlocks: 4017 bytes  <-- exact boundary
+=== Sendrecv verification, N=512 int64 ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=2
+PIDs by rank: 0:15006, 1:15007
+rank 0: sha256=0220d51cf75a42d753e10a2f7f31c9e1... match=True
+rank 1: sha256=64d6cc76b5d652d51ea3636a847182b0... match=True
+(exit code 0)

@@ -1,0 +1,17 @@
+$ mpiexec --oversubscribe -n 8 python3 lab09_mc_integral.py
+=== Lab 3.2 Monte Carlo ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=8
+PIDs by rank: 0:15082, 1:15083, 2:15084, 3:15085, 4:15086, 5:15087, 6:15088, 7:15089
+rank 0: SeedSequence spawn_key=(0,)
+rank 1: SeedSequence spawn_key=(1,)
+rank 2: SeedSequence spawn_key=(2,)
+rank 3: SeedSequence spawn_key=(3,)
+rank 4: SeedSequence spawn_key=(4,)
+rank 5: SeedSequence spawn_key=(5,)
+rank 6: SeedSequence spawn_key=(6,)
+rank 7: SeedSequence spawn_key=(7,)
+samples=20000000
+I estimate      = 0.19766483
+pooled variance = 0.02281428
+99% CI          = [0.19757783, 0.19775183]  (half-width 8.70e-05)
+(exit code 0)

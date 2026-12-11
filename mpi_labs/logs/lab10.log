@@ -1,0 +1,15 @@
+$ mpiexec --oversubscribe -n 6 python3 lab10_stencil_2d.py
+=== Lab 3.3 2D stencil ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=6
+PIDs by rank: 0:15093, 1:15094, 2:15095, 3:15096, 4:15097, 5:15098
+dims=[3, 2] periodic=[True, True]
+rank 0 (0, 0): N=(4, (2, 0)) S=(2, (1, 0)) W=(1, (0, 1)) E=(1, (0, 1))
+rank 1 (0, 1): N=(5, (2, 1)) S=(3, (1, 1)) W=(0, (0, 0)) E=(0, (0, 0))
+rank 2 (1, 0): N=(0, (0, 0)) S=(4, (2, 0)) W=(3, (1, 1)) E=(3, (1, 1))
+rank 3 (1, 1): N=(1, (0, 1)) S=(5, (2, 1)) W=(2, (1, 0)) E=(2, (1, 0))
+rank 4 (2, 0): N=(2, (1, 0)) S=(0, (0, 0)) W=(5, (2, 1)) E=(5, (2, 1))
+rank 5 (2, 1): N=(3, (1, 1)) S=(1, (0, 1)) W=(4, (2, 0)) E=(4, (2, 0))
+step   0: global sum=266649.600000000035
+step 125: global sum=266649.600000001607 abs drift=1.572e-09 rel drift=5.894e-15 OK
+step 250: global sum=266649.600000003469 abs drift=3.434e-09 rel drift=1.288e-14 OK
+(exit code 0)

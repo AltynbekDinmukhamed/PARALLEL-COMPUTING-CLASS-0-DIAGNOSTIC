@@ -1,0 +1,22 @@
+$ python3 lab07_collective_sync.py
+=== Lab 2.3 collective sync ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303
+first local convergence per rank: [None, 67, 211, 37]
+predicted divergence: iteration 37, rank(s) [3]
+running the FAULTY loop under a 3 s watchdog:
+  rank 3 breaks at iteration 37 (res=0.028567)
+result: HANG detected, job killed by watchdog
+=== synchronized termination ===
+user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=4
+PIDs by rank: 0:15067, 1:15068, 2:15069, 3:15070
+  [LOR] it=  1 min=0.072763 max=0.937167 stop=False
+  [LOR] it=  2 min=0.212781 max=0.977023 stop=False
+  [LOR] it=  3 min=0.878555 max=0.997323 stop=False
+  [LOR] it= 37 min=0.028567 max=0.979839 stop=True
+LOR: converged; all ranks stopped at iteration 37; global residual min=0.02856662 max=0.97983883
+  [LAND] it=  1 min=0.072763 max=0.937167 stop=False
+  [LAND] it=  2 min=0.212781 max=0.977023 stop=False
+  [LAND] it=  3 min=0.878555 max=0.997323 stop=False
+  [LAND] it=499 min=0.504730 max=0.999884 stop=False
+LAND: NOT converged (iteration cap); all ranks stopped at iteration 499; global residual min=0.50473007 max=0.99988352
+(exit code 0)
