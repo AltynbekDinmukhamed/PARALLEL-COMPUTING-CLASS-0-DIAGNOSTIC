@@ -1,7 +1,7 @@
 $ mpiexec --oversubscribe -n 8 python3 lab09_mc_integral.py
 === Lab 3.2 Monte Carlo ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=8
-PIDs by rank: 0:15082, 1:15083, 2:15084, 3:15085, 4:15086, 5:15087, 6:15088, 7:15089
+PIDs by rank: 0:15884, 1:15885, 2:15886, 3:15887, 4:15888, 5:15889, 6:15890, 7:15891
 rank 0: SeedSequence spawn_key=(0,)
 rank 1: SeedSequence spawn_key=(1,)
 rank 2: SeedSequence spawn_key=(2,)

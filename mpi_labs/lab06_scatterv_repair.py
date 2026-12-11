@@ -14,7 +14,7 @@ The three bugs:
 $ mpiexec --oversubscribe -n 3 python3 lab06_scatterv_repair.py
 === Lab 2.2 Scatterv repair ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=3
-PIDs by rank: 0:15038, 1:15039, 2:15040
+PIDs by rank: 0:15836, 1:15837, 2:15838
 L=1041 P=3 remainder=0
 FAULTY: 0 elements never written
 counts=[347, 347, 347]
@@ -24,7 +24,7 @@ FIXED: all 1041 elements exactly equal to the serial NumPy reference
 $ mpiexec --oversubscribe -n 5 python3 lab06_scatterv_repair.py
 === Lab 2.2 Scatterv repair ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=5
-PIDs by rank: 0:15043, 1:15044, 2:15045, 3:15046, 4:15047
+PIDs by rank: 0:15841, 1:15842, 2:15843, 3:15844, 4:15845
 L=1041 P=5 remainder=1
 FAULTY: 1 elements never written
 counts=[209, 208, 208, 208, 208]
@@ -34,7 +34,7 @@ FIXED: all 1041 elements exactly equal to the serial NumPy reference
 $ mpiexec --oversubscribe -n 7 python3 lab06_scatterv_repair.py
 === Lab 2.2 Scatterv repair ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=7
-PIDs by rank: 0:15050, 1:15051, 2:15052, 3:15053, 4:15054, 5:15055, 6:15056
+PIDs by rank: 0:15848, 1:15849, 2:15850, 3:15851, 4:15852, 5:15853, 6:15854
 L=1041 P=7 remainder=5
 FAULTY: 5 elements never written
 counts=[149, 149, 149, 149, 149, 148, 148]

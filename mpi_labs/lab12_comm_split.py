@@ -9,7 +9,8 @@ total + other colour total, so it must be identical on all ranks.
 $ mpiexec --oversubscribe -n 8 python3 lab12_comm_split.py
 === Lab 4.2 communicator split ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=8
-PIDs by rank: 0:15105, 1:15106, 2:15107, 3:15108, 4:15109, 5:15110, 6:15111, 7:15112
+PIDs by rank: 0:15915, 1:15916, 2:15917, 3:15918, 4:15919, 5:15920, 6:15921, 7:15922
+colour 1 root: own total=1008981, received=990564
 colour 0 root: own total=990564, received=1008981
 world color  sub  shm  exscan sum   checksum
     0     0    0    0           0    1999545
@@ -21,7 +22,6 @@ world color  sub  shm  exscan sum   checksum
     6     0    3    6      744639    1999545
     7     1    3    7      754447    1999545
 Exscan and checksum verified against serial recomputation
-colour 1 root: own total=1008981, received=990564
 (exit code 0)
 """
 import numpy as np

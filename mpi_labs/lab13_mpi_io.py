@@ -6,7 +6,7 @@ Run: mpiexec --oversubscribe -n 4 python3 lab13_mpi_io.py
 $ mpiexec --oversubscribe -n 4 python3 lab13_mpi_io.py
 === Lab 4.3 MPI-IO ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=4
-PIDs by rank: 0:15115, 1:15116, 2:15117, 3:15118
+PIDs by rank: 0:15925, 1:15926, 2:15927, 3:15928
 output_4106176303.bin: 800000 bytes, 100000 int64, contiguous and strictly increasing
 first=4106176303 last=4106501302
 file deleted: True

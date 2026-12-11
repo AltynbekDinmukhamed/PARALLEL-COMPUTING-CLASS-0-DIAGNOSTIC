@@ -1,7 +1,7 @@
 $ mpiexec --oversubscribe -n 6 python3 lab10_stencil_2d.py
 === Lab 3.3 2D stencil ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=6
-PIDs by rank: 0:15093, 1:15094, 2:15095, 3:15096, 4:15097, 5:15098
+PIDs by rank: 0:15902, 1:15903, 2:15904, 3:15905, 4:15906, 5:15907
 dims=[3, 2] periodic=[True, True]
 rank 0 (0, 0): N=(4, (2, 0)) S=(2, (1, 0)) W=(1, (0, 1)) E=(1, (0, 1))
 rank 1 (0, 1): N=(5, (2, 1)) S=(3, (1, 1)) W=(0, (0, 0)) E=(0, (0, 0))

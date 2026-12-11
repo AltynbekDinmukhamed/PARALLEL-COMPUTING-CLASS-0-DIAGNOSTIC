@@ -11,7 +11,7 @@ internally.
 $ mpiexec --oversubscribe -n 2 python3 lab11_derived_vector.py
 === Lab 4.1 derived vector ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=2
-PIDs by rank: 0:15101, 1:15102
+PIDs by rank: 0:15910, 1:15911
 rank 0: sent column c=303; send buffer shares memory with M: True
 rank 1: column 303 received, bit-for-bit equal; first values [0.97251401 0.7042074  0.38331874]
 datatype freed on both ranks

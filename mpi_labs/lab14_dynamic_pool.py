@@ -9,17 +9,17 @@ the same 64 tasks run serially on rank 0 with the pool's wall time.
 $ mpiexec --oversubscribe -n 6 python3 lab14_dynamic_pool.py
 === Lab 4.4 dynamic pool ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=6
-PIDs by rank: 0:15121, 1:15122, 2:15123, 3:15124, 4:15125, 5:15126
+PIDs by rank: 0:15931, 1:15932, 2:15933, 3:15934, 4:15935, 5:15936
 64 tasks verified; primes among them: 3
 worker  tasks  busy CPU s  utilization
-     1      9      0.0345       50.6%
-     2     12      0.0632       92.7%
-     3     13      0.0343       50.2%
-     4     19      0.0657       96.3%
-     5     11      0.0447       65.6%
-serial   : 0.2364 s
-parallel : 0.0682 s
-speedup  : 3.47x with 5 workers
+     1     13      0.0711       98.7%
+     2     18      0.0632       87.7%
+     3     10      0.0376       52.2%
+     4     14      0.0374       51.9%
+     5      9      0.0380       52.7%
+serial   : 0.2371 s
+parallel : 0.0720 s
+speedup  : 3.29x with 5 workers
 (exit code 0)
 """
 import math

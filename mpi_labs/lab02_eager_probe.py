@@ -23,7 +23,7 @@ Largest payload that completes: 4016 bytes
 Smallest payload that deadlocks: 4017 bytes  <-- exact boundary
 === Sendrecv verification, N=512 int64 ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=2
-PIDs by rank: 0:15006, 1:15007
+PIDs by rank: 0:15807, 1:15808
 rank 0: sha256=0220d51cf75a42d753e10a2f7f31c9e1... match=True
 rank 1: sha256=64d6cc76b5d652d51ea3636a847182b0... match=True
 (exit code 0)

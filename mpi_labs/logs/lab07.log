@@ -8,7 +8,7 @@ running the FAULTY loop under a 3 s watchdog:
 result: HANG detected, job killed by watchdog
 === synchronized termination ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=4
-PIDs by rank: 0:15067, 1:15068, 2:15069, 3:15070
+PIDs by rank: 0:15869, 1:15870, 2:15871, 3:15872
   [LOR] it=  1 min=0.072763 max=0.937167 stop=False
   [LOR] it=  2 min=0.212781 max=0.977023 stop=False
   [LOR] it=  3 min=0.878555 max=0.997323 stop=False

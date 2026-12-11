@@ -1,12 +1,12 @@
 $ mpiexec --oversubscribe -n 4 python3 lab03_buffer_bench.py
 === Lab 1.3 buffer benchmark ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=4
-PIDs by rank: 0:15010, 1:15011, 2:15012, 3:15013
+PIDs by rank: 0:15811, 1:15812, 2:15813, 3:15814
 matrix (4096, 4096), 128 MiB, 15 iterations after 2 warmups
 method            mean s     min s     max s
-(a) bcast         0.0776    0.0737    0.1070
-(b) Bcast         0.0186    0.0175    0.0203
-mean bcast/Bcast ratio: 4.16x
+(a) bcast         0.0778    0.0744    0.0845
+(b) Bcast         0.0188    0.0173    0.0205
+mean bcast/Bcast ratio: 4.14x
 view shape=(4096, 2048) strides=(32768, 16) C-contiguous=False
 Bcast(view) -> BufferError: dlpack: buffer is not contiguous
 Bcast(np.ascontiguousarray(view)) -> OK, verified

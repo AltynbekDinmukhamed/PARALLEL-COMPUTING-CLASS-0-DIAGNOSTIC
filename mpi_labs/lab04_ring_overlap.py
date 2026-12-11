@@ -13,11 +13,11 @@ ratio close to 1 (or below) is therefore a legitimate measurement.
 $ mpiexec --oversubscribe -n 8 python3 lab04_ring_overlap.py
 === Lab 1.4 ring overlap ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=8
-PIDs by rank: 0:15017, 1:15018, 2:15019, 3:15020, 4:15021, 5:15022, 6:15023, 7:15024
+PIDs by rank: 0:15818, 1:15819, 2:15820, 3:15821, 4:15822, 5:15823, 6:15824, 7:15825
 8 hops of 2000000 float64; every rank recovered its vector (np.allclose)
-overlapped : 0.1965 s
-serialized : 0.1985 s
-serialized/overlapped ratio: 1.010
+overlapped : 0.2026 s
+serialized : 0.1962 s
+serialized/overlapped ratio: 0.969
 (exit code 0)
 """
 import os

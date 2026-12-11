@@ -14,30 +14,30 @@ A seeded random delay (0-5 ms) is added to make the race observable.
 $ mpiexec --oversubscribe -n 5 python3 lab05_tag_forensics.py
 === Lab 2.1 tag forensics ===
 user=dimasaltynbek host=MacBook-Pro-Dimas.local S=4106176303 np=5
-PIDs by rank: 0:15029, 1:15030, 2:15031, 3:15032, 4:15033
-trial  0: (src,phase) [(1, 1), (3, 1), (3, 2), (1, 2), (4, 1), (2, 1), (2, 2), (4, 2)]  phase-2 in step 1: 2
+PIDs by rank: 0:15829, 1:15830, 2:15831, 3:15832, 4:15833
+trial  0: (src,phase) [(3, 1), (1, 1), (3, 2), (1, 2), (4, 1), (2, 1), (4, 2), (2, 2)]  phase-2 in step 1: 2
 trial  1: (src,phase) [(3, 1), (1, 1), (2, 1), (4, 1), (3, 2), (4, 2), (1, 2), (2, 2)]  phase-2 in step 1: 0
-trial  2: (src,phase) [(3, 1), (4, 1), (2, 1), (1, 1), (4, 2), (3, 2), (1, 2), (2, 2)]  phase-2 in step 1: 0
+trial  2: (src,phase) [(3, 1), (4, 1), (2, 1), (3, 2), (1, 1), (4, 2), (1, 2), (2, 2)]  phase-2 in step 1: 1
 trial  3: (src,phase) [(1, 1), (4, 1), (2, 1), (3, 1), (4, 2), (1, 2), (3, 2), (2, 2)]  phase-2 in step 1: 0
-trial  4: (src,phase) [(4, 1), (4, 2), (2, 1), (1, 1), (2, 2), (3, 1), (1, 2), (3, 2)]  phase-2 in step 1: 1
+trial  4: (src,phase) [(4, 1), (4, 2), (2, 1), (2, 2), (1, 1), (1, 2), (3, 1), (3, 2)]  phase-2 in step 1: 2
 trial  5: (src,phase) [(4, 1), (2, 1), (4, 2), (3, 1), (1, 1), (2, 2), (1, 2), (3, 2)]  phase-2 in step 1: 1
 trial  6: (src,phase) [(1, 1), (2, 1), (2, 2), (4, 1), (4, 2), (3, 1), (3, 2), (1, 2)]  phase-2 in step 1: 1
-trial  7: (src,phase) [(1, 1), (3, 1), (2, 1), (2, 2), (1, 2), (4, 1), (4, 2), (3, 2)]  phase-2 in step 1: 1
+trial  7: (src,phase) [(1, 1), (3, 1), (2, 1), (2, 2), (1, 2), (4, 1), (3, 2), (4, 2)]  phase-2 in step 1: 1
 trial  8: (src,phase) [(1, 1), (4, 1), (3, 1), (1, 2), (2, 1), (3, 2), (4, 2), (2, 2)]  phase-2 in step 1: 1
 trial  9: (src,phase) [(1, 1), (2, 1), (4, 1), (1, 2), (3, 1), (4, 2), (2, 2), (3, 2)]  phase-2 in step 1: 1
 trial 10: (src,phase) [(1, 1), (2, 1), (4, 1), (3, 1), (1, 2), (3, 2), (4, 2), (2, 2)]  phase-2 in step 1: 0
 trial 11: (src,phase) [(3, 1), (1, 1), (3, 2), (4, 1), (2, 1), (1, 2), (4, 2), (2, 2)]  phase-2 in step 1: 1
 trial 12: (src,phase) [(4, 1), (2, 1), (3, 1), (1, 1), (4, 2), (2, 2), (3, 2), (1, 2)]  phase-2 in step 1: 0
-trial 13: (src,phase) [(1, 1), (1, 2), (3, 1), (2, 1), (4, 1), (4, 2), (2, 2), (3, 2)]  phase-2 in step 1: 1
+trial 13: (src,phase) [(1, 1), (1, 2), (4, 1), (2, 1), (3, 1), (4, 2), (2, 2), (3, 2)]  phase-2 in step 1: 1
 trial 14: (src,phase) [(2, 1), (3, 1), (4, 1), (1, 1), (4, 2), (3, 2), (2, 2), (1, 2)]  phase-2 in step 1: 0
 trial 15: (src,phase) [(2, 1), (1, 1), (3, 1), (4, 1), (2, 2), (3, 2), (1, 2), (4, 2)]  phase-2 in step 1: 0
 trial 16: (src,phase) [(3, 1), (3, 2), (2, 1), (4, 1), (1, 1), (2, 2), (4, 2), (1, 2)]  phase-2 in step 1: 1
 trial 17: (src,phase) [(2, 1), (3, 1), (1, 1), (4, 1), (3, 2), (2, 2), (1, 2), (4, 2)]  phase-2 in step 1: 0
 trial 18: (src,phase) [(4, 1), (1, 1), (4, 2), (3, 1), (1, 2), (3, 2), (2, 1), (2, 2)]  phase-2 in step 1: 1
-trial 19: (src,phase) [(2, 1), (1, 1), (3, 1), (1, 2), (4, 1), (3, 2), (2, 2), (4, 2)]  phase-2 in step 1: 1
-FAULTY: 12/20 trials corrupted; 13/80 phase-1 slots taken by phase-2 messages
+trial 19: (src,phase) [(2, 1), (1, 1), (3, 1), (1, 2), (4, 1), (2, 2), (3, 2), (4, 2)]  phase-2 in step 1: 1
+FAULTY: 13/20 trials corrupted; 15/80 phase-1 slots taken by phase-2 messages
 phase 1 (arrival order [1, 3, 4, 2]): {1: 4106176404, 2: 4106176504, 3: 4106176604, 4: 4106176704}
-phase 2 (arrival order [1, 3, 4, 2]): {1: 4106176405, 2: 4106176505, 3: 4106176605, 4: 4106176705}
+phase 2 (arrival order [1, 3, 2, 4]): {1: 4106176405, 2: 4106176505, 3: 4106176605, 4: 4106176705}
 FIXED: 20/20 trials reconstructed both phases correctly
 (exit code 0)
 """
